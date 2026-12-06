@@ -4,68 +4,68 @@ Arquivo: dimacs/dimacs_KZ2/KZ2-tsukuba/KZ2-tsukuba13.max
 
 Ford-Fulkerson
  Max Flow: 130469
- 1: 951412440 microseconds
- 2: 949458584 microseconds
- 3: 949634816 microseconds
- Average: 950168613.33 microseconds
+ 1: 1212999680354 cycles | 528399575 microseconds | 38.84 MB
+ 2: 1200848452916 cycles | 523106331 microseconds | 38.85 MB
+ 3: 1219827297298 cycles | 531373781 microseconds | 38.85 MB
+ Average: 1211225143522.67 cycles | 527626562.33 microseconds | 38.85 MB
 
 EdmondsKarp
  Max Flow: 130469
- 1: 1000062352 microseconds
- 2: 1001841972 microseconds
- 3: 1003351635 microseconds
- Average: 1001751986.33 microseconds
+ 1: 2352571549489 cycles | 1000062352 microseconds | 38.49 MB
+ 2: 2356524870357 cycles | 1001841972 microseconds | 38.28 MB
+ 3: 2368457772733 cycles | 1003351635 microseconds | 38.49 MB
+ Average: 2359184730859.67 cycles | 1001751986.33 microseconds | 38.42 MB
 
 Dinic
  Max Flow: 130469
- 1: 471868020 microseconds
- 2: 472078417 microseconds
- 3: 473717400 microseconds
- Average: 472554612.33 microseconds
+ 1: 1135289185514 cycles | 473717400 microseconds | 37.97 MB
+ 2: 1133133425207 cycles | 472078417 microseconds | 37.91 MB
+ 3: 1131375312866 cycles | 471868020 microseconds | 37.91 MB
+ Average: 1133265974529.00 cycles | 472554612.33 microseconds | 37.93 MB
 
 PushRelabel
  Max Flow: 130469
- 1: 79460599 microseconds
- 2: 78826855 microseconds
- 3: 80028861 microseconds
- Average: 79438771.67 microseconds
+ 1: 189510685068 cycles | 80028861 microseconds | 38.77 MB
+ 2: 188906014195 cycles | 79460599 microseconds | 38.72 MB
+ 3: 188463688119 cycles |78826855 microseconds  | 38.72 MB
+ Average: 188960129127.33 cycles | 79438771.67 microseconds | 38.74 MB
 
 ========================================
 Arquivo: dimacs/dimacs_KZ2/KZ2-tsukuba/KZ2-tsukuba9.max
 ========================================
 
 Ford-Fulkerson
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 59.36 MB
 
 EdmondsKarp
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 58.41 MB
 
 Dinic
  Max Flow: 770809
- 1: 2190015004 microseconds
- 2: 2187950880 microseconds
- 3: 2176958728 microseconds
- Average: 2184974870.67 microseconds
+ 1: 5257040699712 cycles | 2190015004 microseconds | 57.74 MB
+ 2: 5246648880007 cycles | 2187950880 microseconds | 57.96 MB
+ 3: 5243955994204 cycles | 2176958728 microseconds | 57.71 MB
+ Average: 5249215191307.67 cycles | 2184974870.67 microseconds | 57.80 MB
 
 PushRelabel
  Max Flow: 770809
- 1: 2765161102 microseconds
- 2: 2762872713 microseconds
- 3: 2766531133 microseconds
- Average: 2764854982.67 microseconds
+ 1: 6742779836085 cycles | 2765161102 microseconds | 59.25 MB
+ 2: 6753516289530 cycles | 2766531133 microseconds | 58.99 MB
+ 3: 6739539586375 cycles | 2762872713 microseconds | 59.08 MB
+ Average: 6745278570663.33 cycles | 2764854982.67 microseconds | 59.11 MB
 
 ========================================
 Arquivo: dimacs/dimacs_KZ2/KZ2-tsukuba/KZ2-tsukuba3.max
 ========================================
 
 Ford-Fulkerson
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 73.91 MB
 
 EdmondsKarp
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 72.85 MB
 
 Dinic
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 71.59 MB
 
 PushRelabel
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 73.61 MB

@@ -4,61 +4,56 @@ Arquivo: dimacs/dimacs_deconv/graph3x3.max
 
 Ford-Fulkerson
  Max Flow: 5668675
- 1: 209206643 microseconds
- 2: 211934423 microseconds
- 3: 206350837 microseconds
- Average: 209163967.67 microseconds
+ 1: 769013055152 cycles | 334993658 microseconds | 6.38 MB
+ 2: 765074413919 cycles | 333277927 microseconds | 6.49 MB
+ 3: 750032912984 cycles | 326725622 microseconds | 6.54 MB
+ Average: 761373460685.00 cycles | 331665735.67 microseconds | 6.47 MB
 
 EdmondsKarp
  Max Flow: 5668675
- 1: 35643578 microseconds
- 2: 35484066 microseconds
- 3: 35196259 microseconds
- Average: 35441301.00 microseconds
+ 1: 83247402716 cycles | 35196259 microseconds | 6.31 MB
+ 2: 83326653632 cycles | 35484066 microseconds | 6.30 MB
+ 3: 85678128333 cycles | 35643578 microseconds | 6.32 MB
+ Average: 84084061560.33 cycles | 35441301.00 microseconds | 6.31 MB
 
 Dinic
  Max Flow: 5668675
- 1: 12686024 microseconds
- 2: 12578255 microseconds
- 3: 12681537 microseconds
- Average: 12648605.33 microseconds
+ 1: 30280263623 cycles | 12681537 microseconds | 6.40 MB
+ 2: 30327507487 cycles | 12686024 microseconds | 6.40 MB
+ 3: 30246876226 cycles | 12578255 microseconds | 6.40 MB
+ Average: 30284882445.33 cycles | 12648605.33 microseconds | 6.40 MB
 
 PushRelabel
  Max Flow: 5668675
- 1: 49614 microseconds
- 2: 51621 microseconds
- 3: 50900 microseconds
- Average: 50711.67 microseconds
+ 1: 120978597 cycles | 49614 microseconds | 6.34 MB
+ 2: 127537576 cycles | 50900 microseconds | 6.35 MB
+ 3: 160018935 cycles | 51621 microseconds | 6.34 MB
+ Average: 136178369.33 cycles | 50711.67 microseconds | 6.35 MB
 
 ========================================
 Arquivo: dimacs/dimacs_deconv/graph5x5.max
 ========================================
 
 Ford-Fulkerson
- Max Flow: 6849322
- 1: 1153221510 microseconds
- 2: 1145905235 microseconds
- 3: 1151689206 microseconds
- Average: 1150271983.67 microseconds
+ Status: TIMEOUT | RAM: 11.34 MB
 
 EdmondsKarp
  Max Flow: 6849322
- 1: 275345536 microseconds
- 2: 276166218 microseconds
- 3: 275549459 microseconds
- Average: 275687071.00 microseconds
+ 1: 654263334670 cycles | 276166218 microseconds | 10.95 MB
+ 2: 652827279780 cycles | 275345536 microseconds | 10.95 MB
+ 3: 654104649321 cycles | 275549459 microseconds | 10.95 MB
+ Average: 653731754590.33 cycles | 275687071.00 microseconds | 10.95 MB
 
 Dinic
  Max Flow: 6849322
- 1: 70075667 microseconds
- 2: 70141092 microseconds
- 3: 69852794 microseconds
- Average: 70023184.33 microseconds
+ 1: 170974241230 cycles | 70141092 microseconds | 11.05 MB
+ 2: 170150542326 cycles | 69852794 microseconds | 11.05 MB
+ 3: 170210308784 cycles | 70075667 microseconds | 11.05 MB
+ Average: 170445030780.00 cycles | 70023184.33 microseconds | 11.05 MB
 
 PushRelabel
  Max Flow: 6849322
- 1: 195345 microseconds
- 2: 255579 microseconds
- 3: 238797 microseconds
- Average: 229907.00 microseconds
-
+ 1: 460745890 cycles | 255579 microseconds | 10.96 MB
+ 2: 459272073 cycles | 195345 microseconds | 10.95 MB
+ 3: 460606993 cycles | 238797 microseconds | 10.96 MB
+ Average: 460208318.67 cycles | 229907.00 microseconds | 10.96 MB

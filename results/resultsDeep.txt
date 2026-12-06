@@ -4,27 +4,27 @@ Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.5.bbk.max
 
 Ford-Fulkerson
  Max Flow: 95624
- 1: 56611808 microseconds
- 2: 45858471 microseconds
- 3: 42777550 microseconds
- Average: 48415943.00 microseconds
+ 1: 1813141578659 cycles | 789831764 microseconds | 158.62 MB
+ 2: 1791025699451 cycles | 780197754 microseconds | 158.07 MB
+ 3: 1875359288591 cycles | 816934736 microseconds | 158.04 MB
+ Average: 1826508855567.00 cycles | 795654751.33 microseconds | 158.24 MB
 
 EdmondsKarp
  Max Flow: 95624
- 1: 155365472 microseconds
- 2: 154425875 microseconds
- 3: 158938243 microseconds
- Average: 156243196.67 microseconds
+ 1: 368586616149 cycles | 158938243 microseconds | 158.22 MB
+ 2: 365890196109 cycles | 154425875 microseconds | 158.13 MB
+ 3: 368210978850 cycles | 155365472 microseconds | 158.14 MB
+ Average: 367562597036.00 cycles | 156243196.67 microseconds | 158.16 MB
 
 Dinic
  Max Flow: 95624
- 1: 159973612 microseconds
- 2: 161301425 microseconds
- 3: 159906943 microseconds
- Average: 160393993.33 microseconds
+ 1: 384077924663 cycles | 159973612 microseconds | 158.38 MB
+ 2: 384806772589 cycles | 161301425 microseconds | 158.44 MB
+ 3: 384022444675 cycles | 159906943 microseconds | 158.54 MB
+ Average: 384302380642.33 cycles | 160393993.33 microseconds | 158.45 MB
 
 PushRelabel
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 158.04 MB
 
 ========================================
 Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.7.bbk.max
@@ -32,52 +32,52 @@ Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.7.bbk.max
 
 Ford-Fulkerson
  Max Flow: 234276
- 1: 260327320 microseconds
- 2: 261914537 microseconds
- 3: 254927492 microseconds
- Average: 259056449.67 microseconds
+ 1: 5310574217026 cycles | 2313360210 microseconds | 419.41 MB
+ 2: 5308098016010 cycles | 2312281542 microseconds | 420.16 MB
+ 3: 5247429942505 cycles | 2285853682 microseconds | 420.48 MB
+ Average: 5288700725180.33 cycles | 2303831811.33 microseconds | 420.02 MB
 
 EdmondsKarp
  Max Flow: 234276
- 1: 735598239 microseconds
- 2: 734232106 microseconds
- 3: 737090491 microseconds
- Average: 735640278.67 microseconds
+ 1: 1761219929764 cycles | 737090491 microseconds | 419.28 MB
+ 2: 1752813016364 cycles | 735598239 microseconds | 420.18 MB
+ 3: 1741644784662 cycles | 734232106 microseconds | 419.42 MB
+ Average: 1751892576930.00 cycles | 735640278.67 microseconds | 419.62 MB
 
 Dinic
  Max Flow: 234276
- 1: 797679204 microseconds
- 2: 790519491 microseconds
- 3: 786009990 microseconds
- Average: 791402895.00 microseconds
+ 1: 1878051842781 cycles | 786009990 microseconds | 415.69 MB
+ 2: 1892897099860 cycles | 797679204 microseconds | 416.42 MB
+ 3: 1888187631687 cycles | 790519491 microseconds | 415.67 MB
+ Average: 1886378858109.33 cycles | 791402895.00 microseconds | 415.93 MB
 
 PushRelabel
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 423.09 MB
 
- ========================================
+========================================
 Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.8.bbk.max
 ========================================
 
 Ford-Fulkerson
  Max Flow: 100899
- 1: 38158355 microseconds
- 2: 37651415 microseconds
- 3: 37551329 microseconds
- Average: 37787033.00 microseconds
+ 1: 809045000951 cycles | 352431281 microseconds | 287.66 MB
+ 2: 927065644942 cycles | 405059167 microseconds | 287.11 MB
+ 3: 772228399351 cycles | 336393455 microseconds | 288.09 MB
+ Average: 836113015081.33 cycles | 364627967.67 microseconds | 287.62 MB
 
 EdmondsKarp
  Max Flow: 100899
- 1: 257507601 microseconds
- 2: 257748675 microseconds
- 3: 258535147 microseconds
- Average: 257930474.33 microseconds
+ 1: 614249011112 cycles | 257748675 microseconds | 287.79 MB
+ 2: 615124078303 cycles | 258535147 microseconds | 288.10 MB
+ 3: 611112097324 cycles | 257507601 microseconds | 288.31 MB
+ Average: 613495062246.33 cycles | 257930474.33 microseconds | 288.07 MB
 
 Dinic
  Max Flow: 100899
- 1: 279918499 microseconds
- 2: 272075688 microseconds
- 3: 274132010 microseconds
- Average: 275375399.00 microseconds
+ 1: 651229647879 cycles | 272075688 microseconds | 287.38 MB
+ 2: 652018623918 cycles | 274132010 microseconds | 287.51 MB
+ 3: 656359585439 cycles | 279918499 microseconds | 288.10 MB
+ Average: 653202619078.67 cycles | 275375399.00 microseconds | 287.66 MB
 
 PushRelabel
- Status: TIMEOUT
+ Status: TIMEOUT | RAM: 287.37 MB

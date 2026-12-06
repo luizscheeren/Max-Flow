@@ -1,0 +1,11 @@
+========================================
+Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.8.bbk.max
+========================================
+
+Ford-Fulkerson
+ Max Flow: 100899
+ 1: 809045000951 cycles | 352431281 microseconds | 287.66 MB
+ 2: 927065644942 cycles | 405059167 microseconds | 287.11 MB
+ 3: 772228399351 cycles | 336393455 microseconds | 288.09 MB
+ Average: 836113015081.33 cycles | 364627967.67 microseconds | 287.62 MB
+

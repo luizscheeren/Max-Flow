@@ -6,6 +6,8 @@
 #include <fstream>
 #include <sstream>
 #include <string>
+#include <algorithm>
+#include <random>
 
 #ifndef EDGE_CPP
 #define EDGE_CPP
@@ -26,6 +28,7 @@ int fordFulkerson(vector<vector<Edge>>& edges, int source, int sink)
 {
     int maxFlow = 0;
     int size = edges.size();
+    static mt19937 rng(random_device{}());
 
     vector<int> visited(size, 0);
     vector<path> parent(size);
@@ -36,7 +39,6 @@ int fordFulkerson(vector<vector<Edge>>& edges, int source, int sink)
 
         stack<int> s;
         s.push(source);
-        visited[source] = 1;
 
         bool foundPath = false;
 
@@ -45,20 +47,29 @@ int fordFulkerson(vector<vector<Edge>>& edges, int source, int sink)
             int u = s.top();
             s.pop();
 
+            if (visited[u]) {
+                continue;
+            }
+
+            visited[u] = 1;
+
             if (u == sink)
             {
                 foundPath = true;
                 break;
             }
 
-            for (int i = 0; i < (int)edges[u].size(); i++)
+            vector<int> order(edges[u].size());
+            iota(order.begin(), order.end(), 0);
+            shuffle(order.begin(), order.end(), rng);
+
+            for (int i : order)
             {
                 Edge& e = edges[u][i];
                 int v = e.destination;
 
                 if (!visited[v] && e.maxCapacity - e.flow > 0)
                 {
-                    visited[v] = 1;
                     parent[v] = {u, i};
                     s.push(v);
                 }
@@ -98,7 +109,7 @@ int fordFulkerson(vector<vector<Edge>>& edges, int source, int sink)
 //     ios_base::sync_with_stdio(false);
 //     cin.tie(NULL);
 
-//     string filename = "dimacs_deconv/graph3x3.max";
+//     string filename = "dimacs/dimacs_deconv/graph3x3.max";
 //     ifstream file(filename);
 
 //     if (!file.is_open()) {
