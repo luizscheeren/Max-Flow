@@ -1,0 +1,146 @@
+========================================
+Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.5.bbk.max/deeplogismos.5.bbk.max
+========================================
+
+Ford-Fulkerson
+ Max Flow: 95624
+ 1: 1833591507857 cycles | 798738949 microseconds | 158.01 MB
+ 2: 1802154915969 cycles | 785044715 microseconds | 158.54 MB
+ 3: 1819404365969 cycles | 792558826 microseconds | 158.21 MB
+ 4: 1783365330863 cycles | 776859697 microseconds | 158.16 MB
+ 5: 1791557248362 cycles | 780428218 microseconds | 158.44 MB
+ 6: 1821383982044 cycles | 793421174 microseconds | 158.33 MB
+ 7: 1806108171730 cycles | 786766807 microseconds | 158.21 MB
+ 8: 1751864118177 cycles | 763137318 microseconds | 158.55 MB
+ 9: 1819394273738 cycles | 792554429 microseconds | 158.17 MB
+ 10: 1849135428949 cycles | 805510105 microseconds | 158.44 MB
+ Average: 1807795934365.80 cycles | 787502023.80 microseconds | 158.31 MB
+
+EdmondsKarp
+ Max Flow: 95624
+ 1: 355919532348 cycles | 155043684 microseconds | 158.32 MB
+ 2: 357803898793 cycles | 155864538 microseconds | 158.31 MB
+ 3: 353277077531 cycles | 153892592 microseconds | 158.22 MB
+ 4: 355547514318 cycles | 154881623 microseconds | 158.27 MB
+ 5: 355772930969 cycles | 154979823 microseconds | 158.44 MB
+ 6: 357011806786 cycles | 155519494 microseconds | 158.18 MB
+ 7: 355978335719 cycles | 155069295 microseconds | 158.14 MB
+ 8: 356419830283 cycles | 155261621 microseconds | 158.18 MB
+ 9: 356559115704 cycles | 155322295 microseconds | 158.51 MB
+ 10: 358183618288 cycles | 156029952 microseconds | 158.45 MB
+ Average: 356247366073.90 cycles | 155186491.70 microseconds | 158.30 MB
+
+Dinic
+ Max Flow: 95624
+ 1: 370444845560 cycles | 161371120 microseconds | 158.54 MB
+ 2: 370125592568 cycles | 161232046 microseconds | 158.51 MB
+ 3: 369372204195 cycles | 160903862 microseconds | 158.47 MB
+ 4: 368793137497 cycles | 160651608 microseconds | 158.71 MB
+ 5: 369252499247 cycles | 160851716 microseconds | 158.57 MB
+ 6: 368976177385 cycles | 160731346 microseconds | 158.59 MB
+ 7: 368154120405 cycles | 160373247 microseconds | 158.82 MB
+ 8: 368462719552 cycles | 160507677 microseconds | 158.53 MB
+ 9: 368730217802 cycles | 160624203 microseconds | 158.76 MB
+ 10: 369137312188 cycles | 160801538 microseconds | 158.27 MB
+ Average: 369144882639.90 cycles | 160804836.30 microseconds | 158.58 MB
+
+PushRelabel
+ Status: TIMEOUT | RAM: 158.27 MB
+
+========================================
+Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.7.bbk.max/deeplogismos.7.bbk.max
+========================================
+
+Ford-Fulkerson
+ Max Flow: 234276
+ 1: 5221061032300 cycles | 2274369622 microseconds | 420.14 MB
+ 2: 5194792211183 cycles | 2262926544 microseconds | 420.51 MB
+ 3: 5174928123045 cycles | 2254273460 microseconds | 420.21 MB
+ 4: 5335896217744 cycles | 2324393489 microseconds | 420.75 MB
+ 5: 5426160194902 cycles | 2363713781 microseconds | 421.51 MB
+ 6: 5337269388817 cycles | 2324991662 microseconds | 421.08 MB
+ 7: 5263717247375 cycles | 2292951286 microseconds | 420.22 MB
+ 8: 5221818931790 cycles | 2274699774 microseconds | 419.92 MB
+ 9: 5129501364101 cycles | 2234484907 microseconds | 420.76 MB
+ 10: 5282714377213 cycles | 2301226711 microseconds | 420.05 MB
+ Average: 5258785708847.00 cycles | 2290803123.60 microseconds | 420.42 MB
+
+EdmondsKarp
+ Max Flow: 234276
+ 1: 1718192067547 cycles | 748469284 microseconds | 419.80 MB
+ 2: 1712221760512 cycles | 745868533 microseconds | 419.80 MB
+ 3: 1722573428718 cycles | 750377868 microseconds | 419.89 MB
+ 4: 1705124528540 cycles | 742776876 microseconds | 418.95 MB
+ 5: 1717648234022 cycles | 748232383 microseconds | 420.07 MB
+ 6: 1714791621603 cycles | 746988001 microseconds | 419.44 MB
+ 7: 1704088966306 cycles | 742325770 microseconds | 420.06 MB
+ 8: 1759010359448 cycles | 766250276 microseconds | 420.19 MB
+ 9: 1721722897501 cycles | 750007366 microseconds | 420.43 MB
+ 10: 1707452580215 cycles | 743791009 microseconds | 419.71 MB
+ Average: 1718282644441.20 cycles | 748508736.60 microseconds | 419.83 MB
+
+Dinic
+ Max Flow: 234276
+ 1: 1877672865110 cycles | 817942699 microseconds | 415.88 MB
+ 2: 1868377241231 cycles | 813893384 microseconds | 415.18 MB
+ 3: 1850685797357 cycles | 806186723 microseconds | 415.37 MB
+ 4: 1848244855961 cycles | 805123411 microseconds | 416.42 MB
+ 5: 1861116821502 cycles | 810730634 microseconds | 415.24 MB
+ 6: 1855180052026 cycles | 808144487 microseconds | 415.62 MB
+ 7: 1861157339378 cycles | 810748285 microseconds | 416.18 MB
+ 8: 1865692759878 cycles | 812723983 microseconds | 416.25 MB
+ 9: 1864252777708 cycles | 812096705 microseconds | 416.00 MB
+ 10: 1859868068219 cycles | 810186659 microseconds | 415.51 MB
+ Average: 1861224857837.00 cycles | 810777697.00 microseconds | 415.76 MB
+
+PushRelabel
+ Status: TIMEOUT | RAM: 423.10 MB
+
+========================================
+Arquivo: dimacs/dimacs_deeplogismos/deeplogismos.8.bbk.max/deeplogismos.8.bbk.max
+========================================
+
+Ford-Fulkerson
+ Max Flow: 100899
+ 1: 802367949668 cycles | 349522714 microseconds | 287.46 MB
+ 2: 789064849327 cycles | 343727705 microseconds | 287.83 MB
+ 3: 773782663960 cycles | 337070571 microseconds | 287.85 MB
+ 4: 781696152474 cycles | 340517798 microseconds | 287.64 MB
+ 5: 760578509389 cycles | 331318656 microseconds | 287.94 MB
+ 6: 803275661993 cycles | 349918133 microseconds | 288.22 MB
+ 7: 783820561636 cycles | 341443219 microseconds | 287.47 MB
+ 8: 804407985687 cycles | 350411391 microseconds | 287.09 MB
+ 9: 784563021606 cycles | 341766646 microseconds | 287.68 MB
+ 10: 779366138133 cycles | 339502810 microseconds | 287.61 MB
+ Average: 786292349387.30 cycles | 342519964.30 microseconds | 287.68 MB
+
+EdmondsKarp
+ Max Flow: 100899
+ 1: 604882113613 cycles | 263495122 microseconds | 286.84 MB
+ 2: 603022269104 cycles | 262684946 microseconds | 286.82 MB
+ 3: 596438749098 cycles | 259817075 microseconds | 288.82 MB
+ 4: 597699339647 cycles | 260366203 microseconds | 287.54 MB
+ 5: 603023121018 cycles | 262685320 microseconds | 287.16 MB
+ 6: 595990681251 cycles | 259621890 microseconds | 288.15 MB
+ 7: 598345770131 cycles | 260647799 microseconds | 287.66 MB
+ 8: 595898663605 cycles | 259581806 microseconds | 287.68 MB
+ 9: 597485494295 cycles | 260273052 microseconds | 287.43 MB
+ 10: 598740137287 cycles | 260819591 microseconds | 288.16 MB
+ Average: 599152633904.90 cycles | 260999280.40 microseconds | 287.63 MB
+
+Dinic
+ Max Flow: 100899
+ 1: 654540479698 cycles | 285127004 microseconds | 287.74 MB
+ 2: 638404459559 cycles | 278097927 microseconds | 287.43 MB
+ 3: 638040531510 cycles | 277939395 microseconds | 287.68 MB
+ 4: 638771198009 cycles | 278257683 microseconds | 287.20 MB
+ 5: 643073261369 cycles | 280131722 microseconds | 287.70 MB
+ 6: 635980501226 cycles | 277042015 microseconds | 287.59 MB
+ 7: 640580277799 cycles | 279045743 microseconds | 288.37 MB
+ 8: 644485496834 cycles | 280746911 microseconds | 288.10 MB
+ 9: 642028897723 cycles | 279676783 microseconds | 288.18 MB
+ 10: 638727441483 cycles | 278238622 microseconds | 287.97 MB
+ Average: 641463254521.00 cycles | 279430380.50 microseconds | 287.80 MB
+
+PushRelabel
+ Status: TIMEOUT | RAM: 287.45 MB

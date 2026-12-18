@@ -1,0 +1,228 @@
+========================================
+Arquivo: dimacs/dimacs_deconv/graph3x3.max/export/graph3x3.max
+========================================
+
+Ford-Fulkerson
+ Max Flow: 5668675
+ 1: 765188775814 cycles | 333326335 microseconds | 6.38 MB
+ 2: 756135606726 cycles | 329382942 microseconds | 6.53 MB
+ 3: 744455290599 cycles | 324294837 microseconds | 6.54 MB
+ 4: 741649661847 cycles | 323072667 microseconds | 6.54 MB
+ 5: 731841144333 cycles | 318799942 microseconds | 6.54 MB
+ 6: 749207848709 cycles | 326365116 microseconds | 6.55 MB
+ 7: 734026295986 cycles | 319751825 microseconds | 6.54 MB
+ 8: 721962345903 cycles | 314496604 microseconds | 6.54 MB
+ 9: 742464552438 cycles | 323427645 microseconds | 6.55 MB
+ 10: 732433994615 cycles | 319058197 microseconds | 6.54 MB
+ 11: 727546184834 cycles | 316929000 microseconds | 6.54 MB
+ 12: 735289017942 cycles | 320301884 microseconds | 6.57 MB
+ 13: 736225861518 cycles | 320709985 microseconds | 6.54 MB
+ 14: 743819180409 cycles | 324017738 microseconds | 6.56 MB
+ 15: 737636814271 cycles | 321324615 microseconds | 6.54 MB
+ 16: 738198725141 cycles | 321569392 microseconds | 6.54 MB
+ 17: 747930548737 cycles | 325808705 microseconds | 6.54 MB
+ 18: 740492282895 cycles | 322568496 microseconds | 6.55 MB
+ 19: 736716110659 cycles | 320923545 microseconds | 6.54 MB
+ 20: 731866834680 cycles | 318811134 microseconds | 6.54 MB
+ 21: 723657724866 cycles | 315235134 microseconds | 6.55 MB
+ 22: 736249271080 cycles | 320720184 microseconds | 6.55 MB
+ 23: 726726918052 cycles | 316572117 microseconds | 6.54 MB
+ 24: 727474836973 cycles | 316897920 microseconds | 6.54 MB
+ 25: 732878898880 cycles | 319252003 microseconds | 6.55 MB
+ 26: 739069196268 cycles | 321948581 microseconds | 6.54 MB
+ 27: 733348122924 cycles | 319456403 microseconds | 6.53 MB
+ Average: 737573779522.19 cycles | 321297146.15 microseconds | 6.54 MB
+
+EdmondsKarp
+ Max Flow: 5668675
+ 1: 80438739661 cycles | 35040201 microseconds | 6.39 MB
+ 2: 80960974838 cycles | 35267694 microseconds | 6.39 MB
+ 3: 81064739354 cycles | 35312896 microseconds | 6.40 MB
+ 4: 80343611225 cycles | 34998761 microseconds | 6.39 MB
+ 5: 80470617010 cycles | 35054088 microseconds | 6.39 MB
+ 6: 80410967000 cycles | 35028103 microseconds | 6.41 MB
+ 7: 80220866388 cycles | 34945293 microseconds | 6.41 MB
+ 8: 79645958542 cycles | 34694855 microseconds | 6.39 MB
+ 9: 80588162411 cycles | 35105292 microseconds | 6.39 MB
+ 10: 80886387610 cycles | 35235202 microseconds | 6.41 MB
+ 11: 80277239375 cycles | 34969850 microseconds | 6.39 MB
+ 12: 80365482611 cycles | 35008289 microseconds | 6.41 MB
+ 13: 80515540154 cycles | 35073655 microseconds | 6.40 MB
+ 14: 80606342814 cycles | 35113212 microseconds | 6.39 MB
+ 15: 80896879905 cycles | 35239773 microseconds | 6.40 MB
+ 16: 80860474952 cycles | 35223915 microseconds | 6.39 MB
+ 17: 79950376659 cycles | 34827464 microseconds | 6.39 MB
+ 18: 80559815706 cycles | 35092943 microseconds | 6.39 MB
+ 19: 80705157093 cycles | 35156257 microseconds | 6.39 MB
+ 20: 80905958457 cycles | 35243729 microseconds | 6.39 MB
+ 21: 80591365674 cycles | 35106688 microseconds | 6.39 MB
+ 22: 81213012710 cycles | 35377485 microseconds | 6.40 MB
+ 23: 81449127421 cycles | 35480340 microseconds | 6.39 MB
+ 24: 79438522982 cycles | 34604494 microseconds | 6.39 MB
+ 25: 80870361308 cycles | 35228221 microseconds | 6.39 MB
+ 26: 80253882205 cycles | 34959675 microseconds | 6.39 MB
+ 27: 80563675300 cycles | 35094625 microseconds | 6.39 MB
+ Average: 80557564420.93 cycles | 35091962.96 microseconds | 6.40 MB
+
+Dinic
+ Max Flow: 5668675
+ 1: 28207452011 cycles | 12287542 microseconds | 6.49 MB
+ 2: 28531491283 cycles | 12428698 microseconds | 6.49 MB
+ 3: 28273414999 cycles | 12316276 microseconds | 6.48 MB
+ 4: 28112041792 cycles | 12245980 microseconds | 6.48 MB
+ 5: 27916072165 cycles | 12160613 microseconds | 6.48 MB
+ 6: 28279031914 cycles | 12318724 microseconds | 6.48 MB
+ 7: 28287455786 cycles | 12322393 microseconds | 6.48 MB
+ 8: 28074864453 cycles | 12229785 microseconds | 6.48 MB
+ 9: 28481725700 cycles | 12407020 microseconds | 6.48 MB
+ 10: 28357351383 cycles | 12352840 microseconds | 6.48 MB
+ 11: 28763761682 cycles | 12529878 microseconds | 6.48 MB
+ 12: 27951461827 cycles | 12176029 microseconds | 6.48 MB
+ 13: 28197236975 cycles | 12283092 microseconds | 6.48 MB
+ 14: 31534294050 cycles | 13736758 microseconds | 6.49 MB
+ 15: 27944947879 cycles | 12173192 microseconds | 6.48 MB
+ 16: 28614107865 cycles | 12464686 microseconds | 6.48 MB
+ 17: 28433058827 cycles | 12385819 microseconds | 6.48 MB
+ 18: 28237843935 cycles | 12300782 microseconds | 6.48 MB
+ 19: 28333479342 cycles | 12342442 microseconds | 6.48 MB
+ 20: 28278330858 cycles | 12318418 microseconds | 6.48 MB
+ 21: 28144846934 cycles | 12260270 microseconds | 6.49 MB
+ 22: 27871701438 cycles | 12141285 microseconds | 6.49 MB
+ 23: 28037625292 cycles | 12213563 microseconds | 6.48 MB
+ 24: 28167386080 cycles | 12270089 microseconds | 6.48 MB
+ 25: 27988163246 cycles | 12192017 microseconds | 6.48 MB
+ 26: 28362404966 cycles | 12355041 microseconds | 6.49 MB
+ 27: 28397753298 cycles | 12370440 microseconds | 6.48 MB
+ Average: 28362196517.78 cycles | 12354950.81 microseconds | 6.48 MB
+
+PushRelabel
+ Max Flow: 5668675
+ 1: 120948582 cycles | 52677 microseconds | 6.43 MB
+ 2: 115296102 cycles | 50217 microseconds | 6.42 MB
+ 3: 116551028 cycles | 50763 microseconds | 6.44 MB
+ 4: 115437115 cycles | 50277 microseconds | 6.43 MB
+ 5: 116490170 cycles | 50736 microseconds | 6.44 MB
+ 6: 114296660 cycles | 49781 microseconds | 6.42 MB
+ 7: 114034759 cycles | 49666 microseconds | 6.42 MB
+ 8: 120710417 cycles | 52575 microseconds | 6.43 MB
+ 9: 116288069 cycles | 50648 microseconds | 6.42 MB
+ 10: 120676469 cycles | 52560 microseconds | 6.42 MB
+ 11: 122374743 cycles | 53299 microseconds | 6.43 MB
+ 12: 117661353 cycles | 51246 microseconds | 6.42 MB
+ 13: 117644448 cycles | 51239 microseconds | 6.43 MB
+ 14: 115460690 cycles | 50288 microseconds | 6.45 MB
+ 15: 114519162 cycles | 49877 microseconds | 6.43 MB
+ 16: 116200807 cycles | 50610 microseconds | 6.42 MB
+ 17: 116677896 cycles | 50818 microseconds | 6.43 MB
+ 18: 119748373 cycles | 52155 microseconds | 6.43 MB
+ 19: 116363693 cycles | 50681 microseconds | 6.42 MB
+ 20: 116798094 cycles | 50870 microseconds | 6.43 MB
+ 21: 114132187 cycles | 49709 microseconds | 6.43 MB
+ 22: 114491102 cycles | 49866 microseconds | 6.42 MB
+ 23: 120367993 cycles | 52424 microseconds | 6.43 MB
+ 24: 114680967 cycles | 49948 microseconds | 6.42 MB
+ 25: 116269048 cycles | 50640 microseconds | 6.44 MB
+ 26: 115262223 cycles | 50200 microseconds | 6.43 MB
+ 27: 116348996 cycles | 50675 microseconds | 6.43 MB
+ Average: 116878931.33 cycles | 50905.37 microseconds | 6.43 MB
+
+========================================
+Arquivo: dimacs/dimacs_deconv/graph5x5.max/export/graph5x5.max
+========================================
+
+Ford-Fulkerson
+ Status: TIMEOUT | RAM: 11.34 MB
+
+EdmondsKarp
+ Max Flow: 6849322
+ 1: 627307994136 cycles | 273263881 microseconds | 11.03 MB
+ 2: 630762292730 cycles | 274768620 microseconds | 11.02 MB
+ 3: 631302951995 cycles | 275004139 microseconds | 11.02 MB
+ 4: 630643980162 cycles | 274717083 microseconds | 11.03 MB
+ 5: 630507973381 cycles | 274657836 microseconds | 11.03 MB
+ 6: 631181017381 cycles | 274951023 microseconds | 11.03 MB
+ 7: 630768658601 cycles | 274771394 microseconds | 11.04 MB
+ 8: 629211223100 cycles | 274092954 microseconds | 11.03 MB
+ 9: 631015578341 cycles | 274878956 microseconds | 11.04 MB
+ 10: 630696911770 cycles | 274740140 microseconds | 11.03 MB
+ 11: 631720851465 cycles | 275186181 microseconds | 11.05 MB
+ 12: 626738759539 cycles | 273015915 microseconds | 11.02 MB
+ 13: 629381577191 cycles | 274167163 microseconds | 11.02 MB
+ 14: 629697833562 cycles | 274304928 microseconds | 11.03 MB
+ 15: 634371573303 cycles | 276340872 microseconds | 11.02 MB
+ 16: 631079714682 cycles | 274906894 microseconds | 11.03 MB
+ 17: 632100644307 cycles | 275351625 microseconds | 11.05 MB
+ 18: 631460860782 cycles | 275072927 microseconds | 11.04 MB
+ 19: 630690615178 cycles | 274737397 microseconds | 11.03 MB
+ 20: 631739084031 cycles | 275194125 microseconds | 11.04 MB
+ 21: 634761087038 cycles | 276510550 microseconds | 11.03 MB
+ 22: 630568062767 cycles | 274684012 microseconds | 11.04 MB
+ 23: 633799103333 cycles | 276091497 microseconds | 11.03 MB
+ 24: 631292982324 cycles | 274999797 microseconds | 11.02 MB
+ 25: 632990707438 cycles | 275739349 microseconds | 11.02 MB
+ 26: 632061101755 cycles | 275334399 microseconds | 11.03 MB
+ 27: 631320184953 cycles | 275011646 microseconds | 11.01 MB
+ Average: 631080493527.59 cycles | 274907233.44 microseconds | 11.03 MB
+
+Dinic
+ Max Flow: 6849322
+ 1: 161198068033 cycles | 70220062 microseconds | 11.13 MB
+ 2: 161613572748 cycles | 70401061 microseconds | 11.11 MB
+ 3: 161079152088 cycles | 70168259 microseconds | 11.11 MB
+ 4: 161306073457 cycles | 70267109 microseconds | 11.13 MB
+ 5: 161669813857 cycles | 70425560 microseconds | 11.13 MB
+ 6: 160814148192 cycles | 70052821 microseconds | 11.11 MB
+ 7: 161069413264 cycles | 70164018 microseconds | 11.13 MB
+ 8: 161349210589 cycles | 70285901 microseconds | 11.11 MB
+ 9: 161932060901 cycles | 70539798 microseconds | 11.12 MB
+ 10: 161507142640 cycles | 70354699 microseconds | 11.12 MB
+ 11: 160672128911 cycles | 69990955 microseconds | 11.12 MB
+ 12: 162072298535 cycles | 70600888 microseconds | 11.13 MB
+ 13: 161396494477 cycles | 70306500 microseconds | 11.12 MB
+ 14: 161247469410 cycles | 70241582 microseconds | 11.11 MB
+ 15: 161734727732 cycles | 70453837 microseconds | 11.12 MB
+ 16: 161160499212 cycles | 70203696 microseconds | 11.12 MB
+ 17: 161488941374 cycles | 70346771 microseconds | 11.12 MB
+ 18: 161829944558 cycles | 70495316 microseconds | 11.12 MB
+ 19: 161147067912 cycles | 70197847 microseconds | 11.12 MB
+ 20: 161829900415 cycles | 70495297 microseconds | 11.12 MB
+ 21: 160593080182 cycles | 69956521 microseconds | 11.16 MB
+ 22: 161875447910 cycles | 70515135 microseconds | 11.13 MB
+ 23: 160275289764 cycles | 69818087 microseconds | 11.11 MB
+ 24: 161293004374 cycles | 70261418 microseconds | 11.12 MB
+ 25: 162018429549 cycles | 70577423 microseconds | 11.12 MB
+ 26: 161057482313 cycles | 70158820 microseconds | 11.13 MB
+ 27: 161515547797 cycles | 70358361 microseconds | 11.12 MB
+ Average: 161360978155.33 cycles | 70291027.48 microseconds | 11.12 MB
+
+PushRelabel
+ Max Flow: 6849322
+ 1: 448002671 cycles | 195148 microseconds | 11.03 MB
+ 2: 463222645 cycles | 201776 microseconds | 11.04 MB
+ 3: 449085764 cycles | 195618 microseconds | 11.04 MB
+ 4: 461888346 cycles | 201197 microseconds | 11.03 MB
+ 5: 454799194 cycles | 198108 microseconds | 11.03 MB
+ 6: 452605845 cycles | 197153 microseconds | 11.03 MB
+ 7: 446493572 cycles | 194490 microseconds | 11.04 MB
+ 8: 478639460 cycles | 208487 microseconds | 11.04 MB
+ 9: 458871459 cycles | 199878 microseconds | 11.04 MB
+ 10: 456693083 cycles | 198933 microseconds | 11.04 MB
+ 11: 470844684 cycles | 205099 microseconds | 11.03 MB
+ 12: 459391857 cycles | 200108 microseconds | 11.04 MB
+ 13: 446185326 cycles | 194356 microseconds | 11.04 MB
+ 14: 449425313 cycles | 195767 microseconds | 11.04 MB
+ 15: 441456710 cycles | 192295 microseconds | 11.03 MB
+ 16: 465660530 cycles | 202840 microseconds | 11.04 MB
+ 17: 517229127 cycles | 225303 microseconds | 11.04 MB
+ 18: 470754363 cycles | 205058 microseconds | 11.03 MB
+ 19: 457130290 cycles | 199123 microseconds | 11.04 MB
+ 20: 447328725 cycles | 194855 microseconds | 11.04 MB
+ 21: 533709043 cycles | 232482 microseconds | 11.04 MB
+ 22: 573635985 cycles | 249875 microseconds | 11.03 MB
+ 23: 469082944 cycles | 204330 microseconds | 11.03 MB
+ 24: 454788522 cycles | 198103 microseconds | 11.02 MB
+ 25: 451897422 cycles | 196844 microseconds | 11.04 MB
+ 26: 445610142 cycles | 194105 microseconds | 11.04 MB
+ 27: 457899755 cycles | 199459 microseconds | 11.03 MB
+ Average: 466012325.07 cycles | 202992.22 microseconds | 11.03 MB
+

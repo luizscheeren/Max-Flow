@@ -4,6 +4,7 @@
 #include <stack>
 #include <chrono>
 #include <fstream>
+#include <sstream>
 #include <string>
 #include <iomanip>
 #include <windows.h>
@@ -109,6 +110,7 @@ void runAlgorithmWithProcessTimeout(
     const string& selfExe,
     const string& algoName,
     const string& graphFile,
+    int runs = 10,
     DWORD timeoutMs = 3600000)
 {
     printBoth(out, "\n" + algoName + "\n");
@@ -117,11 +119,11 @@ void runAlgorithmWithProcessTimeout(
     string cmd = "\"" + selfExe + "\" --run-worker \"" + algoName + "\" \"" + graphFile + "\" \"" + tempFile + "\"";
 
     long long maxFlow = 0;
-    unsigned long long cycles[3] = {0, 0, 0};
-    long long micros[3] = {0, 0, 0};
-    double ramMB[3] = {0.0, 0.0, 0.0};
+    vector<unsigned long long> cycles(runs, 0);
+    vector<long long> micros(runs, 0);
+    vector<double> ramMB(runs, 0.0);
 
-    for (int run = 0; run < 3; run++) {
+    for (int run = 0; run < runs; run++) {
         STARTUPINFOA si = {};
         si.cb = sizeof(si);
         PROCESS_INFORMATION pi = {};
@@ -165,15 +167,25 @@ void runAlgorithmWithProcessTimeout(
         DeleteFileA(tempFile.c_str());
     }
 
-    double avgCycles = (cycles[0] + cycles[1] + cycles[2]) / 3.0;
-    double avgMicros = (micros[0] + micros[1] + micros[2]) / 3.0;
-    double avgRamMB = (ramMB[0] + ramMB[1] + ramMB[2]) / 3.0;
+    double sumCycles = 0.0;
+    double sumMicros = 0.0;
+    double sumRamMB = 0.0;
+
+    for (int i = 0; i < runs; i++) {
+        sumCycles += static_cast<double>(cycles[i]);
+        sumMicros += static_cast<double>(micros[i]);
+        sumRamMB += ramMB[i];
+    }
+
+    double avgCycles = sumCycles / runs;
+    double avgMicros = sumMicros / runs;
+    double avgRamMB = sumRamMB / runs;
 
     ostringstream oss;
     oss << " Max Flow: " << maxFlow << "\n";
     oss << fixed << setprecision(2);
 
-    for (int i = 0; i < 3; i++) {
+    for (int i = 0; i < runs; i++) {
         oss << " " << (i + 1) << ": " << cycles[i] << " cycles | " << micros[i] << " microseconds | " << ramMB[i] << " MB\n";
     }
     oss << " Average: " << avgCycles << " cycles | " << avgMicros << " microseconds | " << avgRamMB << " MB\n";
@@ -194,26 +206,29 @@ int main(int argc, char* argv[]) {
     GetModuleFileNameA(NULL, currentExePath, MAX_PATH);
 
     vector<string> filenames = {
-        // "dimacs/dimacs_deconv/graph3x3.max",
-        // "dimacs/dimacs_deconv/graph5x5.max",
-        // "dimacs/dimacs_deeplogismos/deeplogismos.5.bbk.max",
-        // "dimacs/dimacs_deeplogismos/deeplogismos.7.bbk.max",
-        "dimacs/dimacs_deeplogismos/deeplogismos.8.bbk.max",
-        // "dimacs/dimacs_KZ2/KZ2-tsukuba/KZ2-tsukuba13.max",
-        // "dimacs/dimacs_KZ2/KZ2-tsukuba/KZ2-tsukuba9.max",
-        // "dimacs/dimacs_KZ2/KZ2-tsukuba/KZ2-tsukuba3.max"
+        "dimacs/dimacs_deconv/graph3x3.max/export/graph3x3.max",
+        "dimacs/dimacs_deconv/graph5x5.max/export/graph5x5.max",
+        "dimacs/dimacs_deeplogismos/deeplogismos.5.bbk.max/deeplogismos.5.bbk.max",
+        "dimacs/dimacs_deeplogismos/deeplogismos.7.bbk.max/deeplogismos.7.bbk.max",
+        "dimacs/dimacs_deeplogismos/deeplogismos.8.bbk.max/deeplogismos.8.bbk.max",
+        "dimacs/dimacs_KZ2/KZ2-tsukuba/export/KZ2-tsukuba/KZ2-tsukuba13.max",
+        "dimacs/dimacs_KZ2/KZ2-tsukuba/export/KZ2-tsukuba/KZ2-tsukuba9.max",
+        "dimacs/dimacs_KZ2/KZ2-tsukuba/export/KZ2-tsukuba/KZ2-tsukuba3.max"
     };
 
     ofstream out("results/results.txt");
     if (!out.is_open()) return 1;
 
+    const int numRuns = 10;
+    const DWORD timeoutMs = 3600000;
+
     for (const auto& file : filenames) {
         printBoth(out, "========================================\nArquivo: " + file + "\n========================================\n");
 
-        runAlgorithmWithProcessTimeout(out, currentExePath, "Ford-Fulkerson", file, 3600000);
-        // runAlgorithmWithProcessTimeout(out, currentExePath, "EdmondsKarp",   file, 3600000);
-        // runAlgorithmWithProcessTimeout(out, currentExePath, "Dinic",         file, 3600000);
-        // runAlgorithmWithProcessTimeout(out, currentExePath, "PushRelabel",   file, 3600000);
+        runAlgorithmWithProcessTimeout(out, currentExePath, "Ford-Fulkerson", file, numRuns, timeoutMs);
+        runAlgorithmWithProcessTimeout(out, currentExePath, "EdmondsKarp",   file, numRuns, timeoutMs);
+        runAlgorithmWithProcessTimeout(out, currentExePath, "Dinic",         file, numRuns, timeoutMs);
+        runAlgorithmWithProcessTimeout(out, currentExePath, "PushRelabel",   file, numRuns, timeoutMs);
 
         printBoth(out, "\n");
         out.flush();

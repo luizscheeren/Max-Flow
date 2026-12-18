@@ -1,5 +1,7 @@
 .vscode/
-dimacs/
+dimacs/dimacs_deconv
+dimacs/dimacs_deeplogismos
+dimacs/dimacs_KZ2
 *.exe
 *.o
 *.out
